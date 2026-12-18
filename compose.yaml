@@ -1,0 +1,14 @@
+services:
+  studio:
+    build: .
+    ports:
+      - "127.0.0.1:8100:8100"
+    volumes:
+      - drawings:/data
+    environment:
+      MB: ${MB:-20}
+      PIXELS: ${PIXELS:-16000000}
+      TIMEOUT: ${TIMEOUT:-60}
+      SECURE: ${SECURE:-0}
+volumes:
+  drawings:

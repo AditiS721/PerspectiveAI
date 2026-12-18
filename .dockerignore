@@ -1,0 +1,9 @@
+node_modules
+dist
+test-results
+*.sqlite*
+.env
+**/__pycache__
+.git
+public/*.zip
+PerspectiveAI.zip
